@@ -1,0 +1,6 @@
+# GitHub Pages: https://ankylos.github.io/artifacts/
+# keasy's policy has a hand-made page (keasy/privacy-policy.html); its Markdown twin stays out of the
+# site so the two don't compete for the same address.
+title: Ankylos artifacts
+exclude:
+  - keasy/privacy-policy.md

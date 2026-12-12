@@ -1,11 +1,12 @@
 # Ankylos artifacts
 
 Public documents for Ankylos apps and extensions: privacy policies and anything else a store
-listing or an app links to. Each app has its own folder; link to the file on `main`.
+listing or an app links to. Each app has its own folder. They're published with GitHub Pages at
+https://ankylos.github.io/artifacts/ (a Markdown file's page drops `.md` for `.html`).
 
 | App | Policy |
 |---|---|
-| keasy (Chrome extension) | [Markdown](keasy/privacy-policy.md) · [page](keasy/privacy-policy.html) |
+| keasy (Chrome extension) | [page](keasy/privacy-policy.html) · [Markdown](keasy/privacy-policy.md) |
 | Bernie Log | [Markdown](bernie-log/privacy-policy.md) |
 | Bernie QT (버니큐티) | [Markdown](bernie-qt/privacy-policy.md) |
 | hanway_news cookie sync (Chrome extension) | [Markdown](hanway-news-cookie-sync/privacy-policy.md) |
