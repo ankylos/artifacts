@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>keasy privacy policy</title>
+<meta name="claude:search" content="The privacy policy of keasy, a Chrome extension for Korean Air ZED staff travel, in Korean and English side by side. It sums up what leaves the browser, then explains local storage, flight-data sharing, AI chat, weather lookups and third-party services. A plain, formal policy page with a dark header band and a diagram of where data goes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1120);--ink:light-dark(#0f172a,#e2e8f0);--soft:light-dark(#475569,#94a3b8);--rule:light-dark(#e2e8f0,#1e293b);--acc:light-dark(#2563eb,#60a5fa);--tint:light-dark(#eff6ff,#111c33);--head:#0f172a;--headink:#f1f5f9}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1100px;margin:0 auto}
+header{background:var(--head);color:var(--headink)}
+header p{margin:0;color:#94a3b8}
+.mark{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:#60a5fa;margin-bottom:20px}
+.mark svg{width:28px;height:28px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.08;margin:0 0 12px;font-weight:700}
+h1 span{display:block;font-size:.55em;font-weight:600;color:#cbd5e1;margin-top:8px}
+.meta{font-size:14px}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(16px,3vw,40px);align-items:center;margin-top:clamp(24px,4vw,40px)}
+.you{background:#1e293b;border:1px solid #334155;border-radius:14px;padding:20px}
+.you b{display:block;color:#f8fafc;font-size:18px;margin-bottom:6px}
+.you small{display:block;color:#94a3b8;font-size:14px;line-height:1.5}
+.dest{display:grid;gap:10px}
+.dest div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:baseline;padding:12px 16px;border-left:3px solid #60a5fa;background:#111c33;border-radius:0 10px 10px 0}
+.dest i{font-style:normal;color:#60a5fa;font-size:20px;line-height:1;grid-row:span 2}
+.dest b{color:#f8fafc;font-weight:600}
+.dest span{color:#94a3b8;font-size:14px;line-height:1.45}
+.dest .off{border-left-color:#475569}
+.dest .off i{color:#64748b}
+@media(max-width:640px){.flow{grid-template-columns:minmax(0,1fr)}}
+nav{border-bottom:1px solid var(--rule);position:sticky;top:0;background:var(--bg);z-index:2}
+.scroll{overflow-x:auto;display:flex;gap:6px;max-width:1100px;margin:0 auto;padding:8px max(5vw,16px)}
+.scroll a{flex:none;color:var(--soft);text-decoration:none;font-size:14px;padding:10px 12px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
+.scroll a:hover,.scroll a:focus-visible{color:var(--acc);background:var(--tint);outline:none}
+html{scroll-padding-top:72px}
+section{border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+h2{font-size:clamp(22px,3vw,28px);line-height:1.2;margin:0 0 20px}
+h2 small{display:block;font-size:.62em;font-weight:600;color:var(--soft);margin-top:4px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.cols>div>p:first-child{margin-top:0}
+.cols h3{font-size:13px;font-weight:600;color:var(--soft);margin:0 0 6px;letter-spacing:0}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.cols>div+div{border-top:1px dashed var(--rule);padding-top:16px}}
+ul{padding-left:1.2em;margin:.6em 0}
+li{margin:.3em 0}
+.box{background:var(--tint);border-radius:10px;padding:14px 16px;margin:14px 0}
+.box strong{color:var(--acc)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em;overflow-wrap:anywhere}
+a{color:var(--acc)}
+footer{color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#1e293b"/><path d="M7 18.5 25 11l-3.5 9.5-4-2-3 4.5-.6-5.8z" fill="#60a5fa"/></svg>keasy</div>
+    <h1>개인정보 처리방침<span>Privacy policy</span></h1>
+    <p class="meta">최종 수정일 / Last updated: 2026-12-12</p>
+
+    <div class="flow" aria-label="keasy가 브라우저 밖으로 보내는 정보 / What keasy sends outside your browser">
+      <div class="you">
+        <b>사용자의 브라우저 · Your browser</b>
+        <small>사번, 예약, 대기 순번, 설정은 여기에만 저장됩니다.<br>Your employee number, bookings, places in line and settings stay here.</small>
+      </div>
+      <div class="dest">
+        <div><i>→</i><b>bernie-flight.ankylos.org</b><span>항공편별 잔여 좌석·대기 인원 (끌 수 있음) · Per-flight open seats and queue lengths (can be turned off)</span></div>
+        <div class="off"><i>→</i><b>Google Vertex AI · keasy-backend</b><span>AI 기능을 연결한 경우에만, 답에 필요한 정보 · Only if you connect the AI features, what they need to answer</span></div>
+        <div class="off"><i>→</i><b>OpenWeather</b><span>도시 이름과 좌표, 날씨용 · City names and coordinates, for weather</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav><div class="scroll">
+  <a href="#browser">1. 브라우저 · Browser</a>
+  <a href="#sharing">2. 항공편 정보 공유 · Sharing</a>
+  <a href="#ai">3. AI 채팅 · AI chat</a>
+  <a href="#weather">4. 날씨 · Weather</a>
+  <a href="#not-collected">5. 수집 안 함 · Not collected</a>
+  <a href="#third-parties">6. 제3자 · Third parties</a>
+  <a href="#changes">7. 변경 · Changes</a>
+  <a href="#contact">8. 문의 · Contact</a>
+</div></nav>
+
+<main>
+<section class="band" id="about">
+  <div class="wrap cols">
+    <div><p>keasy는 대한항공 직원의 ZED 직원 여행을 돕는 Chrome 확장 프로그램입니다. 노선별 좌석 달력, 목적지 날씨, 선택 사항인 AI 여행 추천을 보여 줍니다. 분석 도구나 광고 추적은 없으며, 정보를 판매하거나 광고에 쓰지 않습니다.</p></div>
+    <div><p>keasy is a Chrome extension that helps Korean Air staff plan ZED staff travel. It shows a seat calendar for a route, the destination's weather, and optional AI trip recommendations. There are no analytics or advertising trackers, and your data is never sold or used for advertising.</p></div>
+  </div>
+</section>
+
+<section class="band" id="browser">
+  <div class="wrap">
+    <h2>1. 브라우저 안에만 있는 정보<small>Information that stays in your browser</small></h2>
+    <div class="cols">
+      <div><h3>한국어</h3><p>keasy는 사용자가 이미 로그인한 ZED 사이트(zed.koreanair.com)의 세션을 이용해 항공편, 좌석, 예약, 대기 정보를 불러옵니다. ZED 로그인 쿠키는 그 쿠키를 발급한 ZED로만 전송되며, keasy가 쿠키를 읽거나 다른 곳으로 보내지 않습니다. 사번은 ZED 페이지에서 읽어 본인의 예약을 조회할 때 ZED로만 보냅니다.</p><p>사번, 예약, 대기 순번, 계획한 여행, 설정, 항공편·날씨 캐시는 브라우저의 확장 프로그램 저장소(chrome.storage)에만 저장되며, 아래 2~4항에 적힌 경우 말고는 어디에도 보내지 않습니다. 확장 프로그램을 삭제하거나 저장소를 지우면 함께 삭제됩니다.</p></div>
+      <div><h3>English</h3><p>keasy uses your signed-in session on the ZED site (zed.koreanair.com) to load flights, seats, bookings and standby queues. Your ZED cookies go only back to ZED, which issued them; keasy doesn't read them or send them anywhere else. Your employee number is read from the ZED page and sent only to ZED, to look up your own bookings.</p><p>Your employee number, bookings, places in line, planned trips, settings, and cached flights and weather are stored only in the browser's extension storage (chrome.storage), and aren't sent anywhere except as described in sections 2–4. They're removed when you uninstall keasy or clear its storage.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band" id="sharing">
+  <div class="wrap">
+    <h2>2. 항공편 정보 공유<small>Sharing flight data</small></h2>
+    <div class="cols">
+      <div>
+        <h3>한국어</h3>
+        <p>"항공편 정보 공유" 설정이 켜져 있으면(기본값: 켜짐), keasy는 사용자가 조회한 항공편에 대한 다음 정보를 Ankylos가 운영하는 서버(<code>bernie-flight.ankylos.org</code>)로 보냅니다.</p>
+        <ul>
+          <li>항공편 번호, 출발·도착 공항, 출발 날짜, 좌석 등급, 출발·도착 시각</li>
+          <li>잔여 좌석 수, 리스팅 인원, 대기 인원 수</li>
+        </ul>
+        <p class="box"><strong>보내지 않는 정보:</strong> 이름, 사번, 예약 번호, 본인이나 다른 사람의 대기 순번, Google 계정, 그 밖의 개인 정보.</p>
+        <p>설치마다 무작위로 만든 식별자가 함께 전송되지만, 과도한 요청을 막는 데만 쓰이며 저장되지 않습니다. 서버는 IP 주소를 저장하지 않습니다. 서버에는 항공편별·날짜별 최신 값 한 건만 남으며, 누가 보냈는지는 기록되지 않습니다. 이 정보는 좌석과 대기 현황이 시간에 따라 어떻게 변하는지 분석하는 데 쓰입니다.</p>
+        <p>계정 메뉴의 "항공편 정보 공유"를 끄면 언제든 전송이 멈춥니다.</p>
+      </div>
+      <div>
+        <h3>English</h3>
+        <p>With "Share flight data" on (the default), keasy sends the following about flights you look up to a server run by Ankylos (<code>bernie-flight.ankylos.org</code>):</p>
+        <ul>
+          <li>Flight number, origin and destination airports, departure date, cabin, departure and arrival times</li>
+          <li>Open seats, number listed, and how many are in the standby queue</li>
+        </ul>
+        <p class="box"><strong>Not sent:</strong> your name, employee number, bookings, your own or anyone else's place in line, your Google account, or any other personal information.</p>
+        <p>A random identifier made by each install is sent too, but it's used only to limit excessive requests and is never stored. The server doesn't store IP addresses. It keeps only the latest values per flight per day, with no record of who sent them. The data is used to study how seat availability and standby queues change over time.</p>
+        <p>Turn off "Share flight data" in the account menu to stop sending at any time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ai">
+  <div class="wrap">
+    <h2>3. AI 채팅과 추천<small>AI chat and recommendations</small></h2>
+    <div class="cols">
+      <div><h3>한국어</h3><p>AI 기능을 쓰려고 Google 계정을 연결하면, 질문과 그에 답하는 데 필요한 정보가 Google Vertex AI(Gemini)로 전송됩니다. 여기에는 공항, 날짜, 좌석 등급, 잔여 좌석 수가 들어가며, AI 채팅에서 본인의 예약이나 대기 순번을 물으면 예약 번호(PNR)와 상태, 대기 순번과 동반 인원, 계획한 여행도 들어갑니다. AI가 웹 검색이 필요하다고 판단하면 검색어가 Google 검색으로 전송됩니다. 대화 내용은 저장하지 않으며 창을 닫으면 사라집니다. 이름과 사번은 보내지 않습니다.</p><p>연결할 때 keasy 서버(keasy-backend, Cloudflare Workers)가 Google 로그인을 마무리하고, 사용 권한을 확인하기 위해 Google 계정 이메일을 확인합니다. 로그인 토큰은 브라우저 세션 동안만 보관되고 브라우저를 닫으면 지워집니다. 연결하지 않으면 아무것도 보내지 않습니다.</p></div>
+      <div><h3>English</h3><p>If you connect a Google account to use the AI features, your questions and the information needed to answer them are sent to Google Vertex AI (Gemini). That's airports, dates, cabins and open seats; when you ask the AI chat about your own bookings or place in line, it also includes your booking references (PNR) and their status, your place in line and party size, and your planned trips. When the AI needs to search the web, its search query goes to Google Search. Chats aren't saved: they're gone when the window closes. Your name and employee number aren't sent.</p><p>When you connect, keasy's server (keasy-backend, on Cloudflare Workers) completes the Google sign-in and checks your Google account's email address against the list of people allowed to use them. The sign-in token is kept only for the browser session and is cleared when the browser closes. Nothing is sent unless you connect.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band" id="weather">
+  <div class="wrap">
+    <h2>4. 날씨<small>Weather</small></h2>
+    <div class="cols">
+      <div><h3>한국어</h3><p>목적지 날씨를 보여 주기 위해 도시 이름과 그 도시의 좌표를 OpenWeather로 보냅니다. 사용자의 위치는 사용하지 않으며, 개인 정보는 포함되지 않습니다.</p></div>
+      <div><h3>English</h3><p>To show destination weather, city names and the cities' coordinates are sent to OpenWeather. Your own location is never used, and no personal information is included.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band" id="not-collected">
+  <div class="wrap">
+    <h2>5. 수집하지 않는 정보<small>What keasy doesn't collect</small></h2>
+    <div class="cols">
+      <div><h3>한국어</h3><p>keasy는 방문 기록, 다른 웹페이지의 내용, 키 입력, 마우스 동작, 기기 위치, 건강·금융·결제 정보, 개인 메시지를 수집하거나 전송하지 않습니다.</p></div>
+      <div><h3>English</h3><p>keasy doesn't collect or send your browsing history, the content of other web pages, keystrokes, mouse activity, device location, health, financial or payment information, or personal messages.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band" id="third-parties">
+  <div class="wrap">
+    <h2>6. 제3자 서비스<small>Third-party services</small></h2>
+    <div class="cols">
+      <div><h3>한국어</h3><p>각 기능에 필요한 요청은 해당 서비스의 개인정보 처리방침을 따릅니다.</p><ul><li>대한항공 ZED (zed.koreanair.com)</li><li><a href="https://policies.google.com/privacy">Google Cloud / Vertex AI</a></li><li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a></li><li><a href="https://openweather.co.uk/privacy-policy">OpenWeather</a></li></ul></div>
+      <div><h3>English</h3><p>Requests made for these features are subject to those services' own privacy policies:</p><ul><li>Korean Air ZED (zed.koreanair.com)</li><li><a href="https://policies.google.com/privacy">Google Cloud / Vertex AI</a></li><li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a></li><li><a href="https://openweather.co.uk/privacy-policy">OpenWeather</a></li></ul></div>
+    </div>
+  </div>
+</section>
+<section class="band" id="changes">
+  <div class="wrap">
+    <h2>7. 방침 변경<small>Changes to this policy</small></h2>
+    <div class="cols">
+      <div><h3>한국어</h3><p>이 방침이 바뀌면 위의 최종 수정일을 고칩니다.</p></div>
+      <div><h3>English</h3><p>If this policy changes, the "Last updated" date above will change.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band" id="contact">
+  <div class="wrap">
+    <h2>8. 문의<small>Contact</small></h2>
+    <div class="cols">
+      <div><h3>한국어</h3><p>개인정보 처리에 관한 문의는 Ankylos로 보내 주세요: <a href="mailto:ankylos.bernie@gmail.com">ankylos.bernie@gmail.com</a></p></div>
+      <div><h3>English</h3><p>For questions about privacy, contact Ankylos at <a href="mailto:ankylos.bernie@gmail.com">ankylos.bernie@gmail.com</a>.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band"><div class="wrap">keasy · Ankylos</div></footer>
+</body>
+</html>
