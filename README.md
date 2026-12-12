@@ -6,7 +6,7 @@ https://ankylos.github.io/artifacts/ (a Markdown file's page drops `.md` for `.h
 
 | App | Policy |
 |---|---|
-| keasy (Chrome extension) | [page](keasy/privacy-policy.html) · [Markdown](keasy/privacy-policy.md) |
+| bernie-flight / 버니비행 (Chrome extension, formerly keasy) | [page](bernie-flight/privacy-policy.html) · [Markdown](bernie-flight/privacy-policy.md) |
 | Bernie Log | [Markdown](bernie-log/privacy-policy.md) |
 | Bernie QT (버니큐티) | [Markdown](bernie-qt/privacy-policy.md) |
 | hanway_news cookie sync (Chrome extension) | [Markdown](hanway-news-cookie-sync/privacy-policy.md) |
